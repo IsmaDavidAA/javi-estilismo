@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Javi Estilismo · Peluquería en Cochabamba</title>
+  <meta name="description" content="Javi Estilismo, peluquería en C. Antezana 725, Cochabamba. Lunes a sábado de 10:00 a 19:30. Teléfono 77485481.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Javi Estilismo">
+  <meta property="og:description" content="Hair stylists. C. Antezana 725, Cochabamba. Lunes a sábado de 10:00 a 19:30.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_BO">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Javi Estilismo",
+    "description": "Hair stylists.",
+    "telephone": "+59177485481",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "C. Antezana 725",
+      "addressLocality": "Cochabamba",
+      "addressCountry": "BO"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -17.3847273,
+      "longitude": -66.1548163
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "19:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "40"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#inicio">
+      <span>Peluquería</span>
+      Javi
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu">
+      <a href="#horario">Horario</a>
+      <a href="#donde">Dónde</a>
+      <a class="btn" href="tel:+59177485481">Llamar</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <p class="kicker">Cochabamba</p>
+      <h1>Javi Estilismo</h1>
+      <p class="role">Hair stylists</p>
+      <p class="lead">Abre de lunes a sábado, de 10:00 a 19:30. El domingo no abre. El teléfono de la ficha es el 77485481.</p>
+      <p class="status" data-status>Consultando el horario…</p>
+      <p class="facts"><span>4,7</span> · 40 reseñas · Peluquería</p>
+      <a class="btn" href="tel:+59177485481">Llamar al 77485481</a>
+    </section>
+
+    <section class="hours" id="horario">
+      <ol>
+        <li data-days="1,2,3,4,5,6">
+          <span>Lunes a sábado</span>
+          <strong>10:00 – 19:30</strong>
+        </li>
+        <li data-day="0">
+          <span>Domingo</span>
+          <strong>Cerrado</strong>
+        </li>
+      </ol>
+    </section>
+
+    <section class="where" id="donde">
+      <div>
+        <h2>C. Antezana 725</h2>
+        <p>Cochabamba.</p>
+        <p class="phone"><a href="tel:+59177485481">77485481</a></p>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.3847273,-66.1548163">Cómo llegar</a>
+      </div>
+      <iframe title="Mapa de Javi Estilismo" src="https://maps.google.com/maps?q=-17.3847273,-66.1548163&amp;z=17&amp;output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Javi Estilismo · C. Antezana 725, Cochabamba</p>
+    <p>El texto es el de la ficha pública de Google.</p>
+  </footer>
+
+  <a class="call-float" href="tel:+59177485481">Llamar</a>
+  <script src="script.js"></script>
+</body>
+</html>
