@@ -19,20 +19,20 @@ function clock(mins) {
 function nextOpen(day) {
   for (let i = 1; i <= 7; i++) {
     const next = (day + i) % 7;
-    if (schedule[next].length) return "abre " + dayName[next] + " a las " + clock(schedule[next][0][0]);
+    if (schedule[next].length) return "Abre " + dayName[next] + " a las " + clock(schedule[next][0][0]);
   }
   return "cerrado";
 }
 
 function statusFor(day, mins) {
   const spans = schedule[day];
-  if (!spans.length) return "Cerrado hoy · " + nextOpen(day);
+  if (!spans.length) return "Cerrado hoy. " + nextOpen(day);
   for (const [open, close] of spans) {
-    if (mins >= open && mins < close) return "Abierto ahora · hasta las " + clock(close);
+    if (mins >= open && mins < close) return "Abierto ahora, hasta las " + clock(close);
   }
   const upcoming = spans.find(([open]) => mins < open);
-  if (upcoming) return "Cerrado ahora · abre a las " + clock(upcoming[0]);
-  return "Cerrado ahora · " + nextOpen(day);
+  if (upcoming) return "Cerrado ahora. Abre a las " + clock(upcoming[0]);
+  return "Cerrado ahora. " + nextOpen(day);
 }
 
 function renderStatus() {
