@@ -60,6 +60,7 @@ function setupHeader() {
   const toggle = document.querySelector(".nav-toggle");
   const menu = document.querySelector("#menu");
   const hero = document.querySelector(".hero");
+  const cue = hero ? hero.querySelector(".btn") || hero : null;
   const float = document.querySelector(".call-float");
   if (!toggle || !menu) return;
   toggle.addEventListener("click", () => {
@@ -74,7 +75,7 @@ function setupHeader() {
   });
   const onScroll = () => {
     if (!float || !hero) return;
-    float.classList.toggle("is-visible", hero.getBoundingClientRect().bottom < 72);
+    float.classList.toggle("is-visible", cue.getBoundingClientRect().bottom < 72);
   };
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("hashchange", onScroll);
