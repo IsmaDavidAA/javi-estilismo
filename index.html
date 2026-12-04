@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Javi Estilismo, peluquería en Cochabamba</title>
-  <meta name="description" content="Javi Estilismo, peluquería en C. Antezana 725, Cochabamba. Lunes a sábado de 10:00 a 19:30. Teléfono 77485481.">
+  <title>Javi Estilismo, en Cochabamba</title>
+  <meta name="description" content="Javi Estilismo, color y corte en C. Antezana 725, Cochabamba. Lunes a sábado de 10:00 a 19:30. Teléfono 77485481.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Javi Estilismo">
-  <meta property="og:description" content="Hair stylists. C. Antezana 725, Cochabamba. Lunes a sábado de 10:00 a 19:30.">
+  <meta property="og:description" content="Color y corte en C. Antezana 725, Cochabamba. Lunes a sábado de 10:00 a 19:30.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_BO">
   <meta property="og:image" content="https://ismadavidaa.github.io/javi-estilismo/assets/color.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -23,30 +23,10 @@
     "description": "Hair stylists.",
     "telephone": "+59177485481",
     "image": "https://ismadavidaa.github.io/javi-estilismo/assets/color.jpg",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "C. Antezana 725",
-      "addressLocality": "Cochabamba",
-      "addressCountry": "BO"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -17.3847273,
-      "longitude": -66.1548163
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "10:00",
-        "closes": "19:30"
-      }
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.7",
-      "reviewCount": "40"
-    }
+    "address": { "@type": "PostalAddress", "streetAddress": "C. Antezana 725", "addressLocality": "Cochabamba", "addressCountry": "BO" },
+    "geo": { "@type": "GeoCoordinates", "latitude": -17.3847273, "longitude": -66.1548163 },
+    "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "19:30" }],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "40" }
   }
   </script>
 </head>
@@ -55,33 +35,49 @@
     <a class="brand" href="#inicio">Javi</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu">
+      <a href="#carta">Carta</a>
       <a href="#horario">Horario</a>
       <a href="#donde">Dónde</a>
-      <a class="btn" href="tel:+59177485481">Llamar</a>
+      <a class="btn" href="tel:+59177485481">Pedir hora</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="inicio">
-      <img src="assets/color.jpg" width="880" height="720" alt="Color cobrizo hecho en Javi Estilismo, visto de espalda">
+      <figure class="frame">
+        <img src="assets/color.jpg" width="880" height="720" alt="Reflejos cobrizos en Javi Estilismo">
+      </figure>
       <div class="hero-copy">
-        <p class="role">Peluquería</p>
-        <h1>Javi <span>Estilismo</span></h1>
-        <p class="lead">Hair stylists.</p>
-        <p class="score">4,7 sobre 40 reseñas.</p>
+        <p class="kicker">Estilismo en C. Antezana</p>
+        <h1>Color que se nota al girar la cabeza.</h1>
+        <p class="lede">Javi Estilismo trabaja el reflejo sobre el largo que ya tienes. 4,7 sobre 40 reseñas.</p>
         <p class="status" data-status>Consultando el horario…</p>
-        <a class="btn" href="tel:+59177485481">Llamar al 77485481</a>
-        <ol class="hours" id="horario">
-          <li data-days="1,2,3,4,5,6">
-            <span>Lunes a sábado</span>
-            <strong>10:00 – 19:30</strong>
-          </li>
-          <li data-day="0">
-            <span>Domingo</span>
-            <strong>Cerrado</strong>
-          </li>
-        </ol>
+        <a class="btn" href="tel:+59177485481">Pedir hora al 77485481</a>
       </div>
+    </section>
+
+    <section class="carta" id="carta">
+      <div class="carta-head">
+        <h2>La carta</h2>
+        <p>Una muestra de tiempos y precios para conversar en la silla. El largo y el estado del cabello mueven la cifra.</p>
+      </div>
+      <ol class="prices">
+        <li><span>Corte y brushing <small>50 min</small></span><b>Bs 70</b></li>
+        <li><span>Color completo <small>2 h</small></span><b>Bs 220</b></li>
+        <li><span>Mechas o balayage <small>3 h</small></span><b>Bs 280</b></li>
+        <li><span>Tratamiento de brillo <small>40 min</small></span><b>Bs 90</b></li>
+      </ol>
+    </section>
+
+    <section class="day" id="horario">
+      <div>
+        <h2>Lunes a sábado, hasta las 19:30.</h2>
+        <p>El domingo el local descansa. La carta de arriba es una muestra: el tiempo real lo marca el largo del cabello.</p>
+      </div>
+      <ol class="hours">
+        <li data-days="1,2,3,4,5,6"><span>Lunes a sábado</span><strong>10:00 – 19:30</strong></li>
+        <li data-day="0"><span>Domingo</span><strong>Cerrado</strong></li>
+      </ol>
     </section>
 
     <section class="where" id="donde">
@@ -97,10 +93,9 @@
 
   <footer>
     <p>Javi Estilismo, C. Antezana 725, Cochabamba</p>
-    <p>Texto, horario y foto de la ficha pública de Google.</p>
+    <p>Horario, teléfono, dirección y foto salen de la ficha de Google. La carta y los precios son una muestra para el local.</p>
   </footer>
-
-  <a class="call-float" href="tel:+59177485481">Llamar</a>
+  <a class="call-float" href="tel:+59177485481">Pedir hora</a>
   <script src="script.js"></script>
 </body>
 </html>
